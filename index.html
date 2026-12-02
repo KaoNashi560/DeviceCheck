@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DeviceCheck — Free Camera, Microphone &amp; Speaker Test</title>
+    <meta
+      name="description"
+      content="Test your webcam, microphone, speakers, and screen sharing before an online meeting. DeviceCheck is a free, private browser-based meeting readiness tester."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DeviceCheck" />
+    <meta property="og:title" content="DeviceCheck — Free Camera, Microphone &amp; Speaker Test" />
+    <meta
+      property="og:description"
+      content="Test your webcam, microphone, speakers, and screen sharing before an online meeting. DeviceCheck is a free, private browser-based meeting readiness tester."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="DeviceCheck — Free Camera, Microphone &amp; Speaker Test" />
+    <meta
+      name="twitter:description"
+      content="Test your webcam, microphone, speakers, and screen sharing before an online meeting. DeviceCheck is a free, private browser-based meeting readiness tester."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236366F1'/%3E%3Crect x='6' y='9' width='20' height='14' rx='3.5' fill='none' stroke='white' stroke-width='2'/%3E%3Cpath d='M10.5 16.5l3.2 3 7.8-7.5' fill='none' stroke='%2322D3EE' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('devicecheck-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "DeviceCheck",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "description": "Test your webcam, microphone, speakers, and screen sharing before an online meeting. DeviceCheck is a free, private browser-based meeting readiness tester.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body class="antialiased bg-[#F8FAFC] text-[#0F172A] dark:bg-[#090E1A] dark:text-[#F8FAFC] selection:bg-indigo-500/20 selection:text-indigo-700 dark:selection:text-indigo-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

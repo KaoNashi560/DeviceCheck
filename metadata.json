@@ -1,0 +1,6 @@
+{
+  "name": "DeviceCheck",
+  "description": "Test your webcam, microphone, speakers, and screen sharing before an online meeting. DeviceCheck is a free, private browser-based meeting readiness tester.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
